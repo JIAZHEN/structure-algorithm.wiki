@@ -5,3 +5,17 @@
 
 ## The way to picture a Tree method (recursion)
 ![image](https://user-images.githubusercontent.com/1108303/37866828-e2e27254-2f87-11e8-90a3-06d143415532.png)
+
+## Depth-First 
+
+### In Order specifically for Binary Tree
+(Left-Middle-Right) 
+![image](https://user-images.githubusercontent.com/1108303/37866856-41a79a76-2f88-11e8-8a19-e3cf497f0bd7.png)
+
+### Pre Order for general trees
+(Middle-Left-Right)
+![image](https://user-images.githubusercontent.com/1108303/37866947-7cc4ed06-2f89-11e8-9d8f-d572e4855723.png)
+
+### Post Order for general trees
+(Left-Right-Middle)
+![image](https://user-images.githubusercontent.com/1108303/37866984-239572e0-2f8a-11e8-8c43-1ba7213879ad.png)
