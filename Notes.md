@@ -22,5 +22,6 @@
 ![image](https://user-images.githubusercontent.com/1108303/37866984-239572e0-2f8a-11e8-8c43-1ba7213879ad.png)
 
 ## Breath-First, level traversal
+Traverse all nodes at one level before processing the next level
 **is using Queue**
 ![image](https://user-images.githubusercontent.com/1108303/37867167-5c3e48b8-2f8c-11e8-83be-c1490b102bf2.png)
